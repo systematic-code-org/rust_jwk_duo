@@ -12,7 +12,7 @@ public:
   - aes-gcm
   links:
   - type: repo
-    url: https://github.com/qtpi-bonding-org/rust_jwk_duo
+    url: https://github.com/systematic-code-org/rust_jwk_duo
 facts:
 - id: signing-ecdsa-p256-p1363
   assertion: SigningKeyPair signs bytes with ECDSA over P-256 through the p256 crate and returns a 64-byte
